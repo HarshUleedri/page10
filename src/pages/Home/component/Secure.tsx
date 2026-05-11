@@ -1,4 +1,3 @@
-import React from 'react';
 import SubHeading from '../../../component/SubHeading';
 
 export default function Secure() {
@@ -16,7 +15,7 @@ export default function Secure() {
         laborum adipisci magni, totam minima nobis sint eveniet vel illum quia?
       </p>
 
-      <div className="border-secondary/50 mx-auto w-1/3 rounded-2xl border shadow-md shadow-sky-50 mb-4 p-2">
+      <div className="border-secondary/50 mx-auto mb-4 w-1/3 rounded-2xl border p-2 shadow-md shadow-sky-50">
         <div className="border-secondary/50 rounded-2xl border p-4">
           <div className="bg-secondary/20 flex items-center gap-6 rounded-full p-2">
             <div className="bg-accent size-12 rounded-full"></div>
@@ -30,8 +29,8 @@ export default function Secure() {
         </div>
       </div>
 
-      <div className="border-secondary/50 mx-auto w-1/3 rounded-2xl border shadow-sky-50 shadow-xl p-2">
-        <div className="border-secondary/50 space-y-8  rounded-2xl border p-4">
+      <div className="border-secondary/50 mx-auto w-1/3 rounded-2xl border p-2 shadow-xl shadow-sky-50">
+        <div className="border-secondary/50 space-y-8 rounded-2xl border p-4">
           <p className="text-secondary mb-2 text-sm">Lorem, ipsum.</p>
           <p className="text-4xl font-bold">
             $3,050.00{' '}

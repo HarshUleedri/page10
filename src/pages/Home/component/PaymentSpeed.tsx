@@ -1,4 +1,3 @@
-import React from 'react';
 import SubHeading from '../../../component/SubHeading';
 
 export default function PaymentSpeed() {
@@ -65,7 +64,7 @@ export default function PaymentSpeed() {
           </div>
         </div>
       </div>
-      <div className="pl-20 space-y-4 lg:w-1/2">
+      <div className="space-y-4 pl-20 lg:w-1/2">
         <div className="border-secondary/50 w-3/4 rounded-2xl border p-2 shadow-xl shadow-sky-50">
           <div className="border-secondary/50 space-y-8 rounded-2xl border p-4">
             <div className="flex items-center gap-6">
